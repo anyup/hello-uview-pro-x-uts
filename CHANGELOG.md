@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.14（2026-11-30）
+
+### ✨ Features | 新功能
+
+- **ux-swipe-action:** 新增自动收起和受控显示功能
+- **swipe-action:** 新增保持展开功能并优化受控模式用法演示
+
 ## 1.1.13（2026-11-28）
 
 ### ✨ Features | 新功能
