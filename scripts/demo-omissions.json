@@ -33,6 +33,11 @@
     "thumbWidth": "缩略图宽高，默认 30px 即演示外观，有意省略",
     "padding": "头/体/底内边距，默认 15px 统一，有意省略"
   },
+  "form": {
+    "borderBottom": "是否显示表单域下划线边框，默认 true 即演示外观，有意省略",
+    "labelAlign": "label 字体对齐方式，默认 left 即演示外观，有意省略",
+    "labelStyle": "label 内联样式，属视觉微调，示例页未覆盖，有意省略"
+  },
   "image": {
     "showMenuByLongpress": "长按显示识别小程序码菜单，仅微信小程序生效，H5/App 无效，有意省略",
     "webp": "webp 仅对微信小程序网络资源有效，H5/App 忽略，有意省略"
