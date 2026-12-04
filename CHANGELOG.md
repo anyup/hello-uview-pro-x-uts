@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.22（2026-12-04）
+
+### 🐛 Bug Fixes | Bug 修复
+
+- 修复脚本中 props 解析和事件校验的逻辑问题
+
+### ♻️ Code Refactoring | 代码重构
+
+- 更新 form 表单多个组件的 easycom 文档提示和类型定义
+
 ## 1.1.21（2026-12-03）
 
 ### ♻️ Code Refactoring | 代码重构
