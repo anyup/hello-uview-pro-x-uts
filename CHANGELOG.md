@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.1.25（2026-12-05）
+
+### ✨ Features | 新功能
+
+- **ux-slider:** 完善滑块组件的类型定义，新增easycom.json文档文件，统一整理了组件的所有属性、事件和使用说明
+
 ## 1.1.24（2026-12-05）
 
 ### ✨ Features | 新功能
