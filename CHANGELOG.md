@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.1（2026-12-09）
+
+### ✨ Features | 新功能
+
+- **ux-qrcode:** 基于 canvas 2D 实现二维码组件，支持自定义颜色、定位符与数据点形状、中心 logo、静区宽度及状态覆盖层，提供完整的类型定义、EasyCom 配置和示例，适配多端运行场景，支持 complete 和 error 事件回调
+- **qrcode:** 新增 qrcode 二维码组件及相关演示页面，包含基础用法、自定义尺寸、颜色形状、中心 logo 等多种示例
+
 ## 1.2.0（2026-12-08）
 
 ### ✨ Features | 新功能
