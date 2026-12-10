@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.4（2026-12-10）
+
+### ⚡ Performance Improvements | 性能优化
+
+- **ux-line-progress:** 优化进度条动画性能，减少重排卡顿，减少 App 端高频更新时的重排卡顿问题
+
 ## 1.2.3（2026-12-10）
 
 ### ✨ Features | 新功能
