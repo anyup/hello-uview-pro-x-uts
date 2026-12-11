@@ -686,6 +686,8 @@
             "basicDesc": "Uses the success theme color by default, displays the percentage inside, with semicircular ends.",
             "dynamicTitle": "Dynamic Progress",
             "dynamicDesc": "Tap the buttons to increase or decrease by 10% and watch the width transition; handy for comparing smoothness on low-end devices.",
+            "noAnimationTitle": "Disable Animation",
+            "noAnimationDesc": "With animation set to false the width jumps straight to the target value. Recommended for high-frequency updates such as countdowns or polling, avoiding continuous per-frame relayout on low-end devices.",
             "themeTitle": "Configure Theme",
             "themeDesc": "Configure primary/error/warning/info themes via type; once set, active-color becomes ineffective.",
             "customColorTitle": "Custom Color",

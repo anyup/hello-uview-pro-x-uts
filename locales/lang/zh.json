@@ -686,6 +686,8 @@
             "basicDesc": "默认使用 success 主题色，内部显示百分比，两端为半圆。",
             "dynamicTitle": "动态进度",
             "dynamicDesc": "点按钮增减 10%，观察宽度过渡的实际手感，可用来对比低端机上的流畅度。",
+            "noAnimationTitle": "关闭动画",
+            "noAnimationDesc": "animation 设为 false 后宽度直接跳到目标值。倒计时、轮询这类高频刷新场景建议关闭，避免低端机连续逐帧重排。",
             "themeTitle": "配置主题",
             "themeDesc": "通过 type 配置 primary/error/warning/info 主题，设置后 active-color 失效。",
             "customColorTitle": "自定义颜色",
