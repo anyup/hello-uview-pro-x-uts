@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.6（2026-12-11）
+
+### ✨ Features | 新功能
+
+- **ux-upload:** 新增 ux-upload 上传组件，支持图片/视频/媒体/文件选择、网格与列表展示、自动/手动上传、进度回显、失败重试、删除与预览等功能
+- **upload:** 新增完整的上传组件演示页面，包含选择与自动上传、网格与列表展示、显示项控制、点击预览、删除与禁用、选择类型、选择来源与规格、数量与格式限制、手动上传与实例方法、失败与重试、自定义入口与文件项、完全自绘等12个功能演示区块
+
 ## 1.2.5（2026-12-11）
 
 ### ♻️ Code Refactoring | 代码重构
