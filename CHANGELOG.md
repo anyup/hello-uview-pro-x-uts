@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.2.5（2026-12-11）
+
+### ♻️ Code Refactoring | 代码重构
+
+- 新增 ux-loadmore、ux-navbar、ux-number-box、ux-notice-bar 组件的 easycom 配置文件，完善组件定义
+
 ## 1.2.4（2026-12-10）
 
 ### ⚡ Performance Improvements | 性能优化
